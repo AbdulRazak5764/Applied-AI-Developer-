@@ -1,0 +1,18 @@
+{
+  "total_rows": 83,
+  "distinct_questions": 18,
+  "train_questions": 14,
+  "val_questions": 4,
+  "distinct_case_families": 18,
+  "val_question_ids": [
+    "T15",
+    "T17",
+    "T18",
+    "T19"
+  ],
+  "positive_rows": 29,
+  "hard_negative_rows": 36,
+  "easy_negative_rows": 18,
+  "leakage_check_passed": true,
+  "checking_method": "Automated keyword-density candidate extraction followed by strict split/reference-ID/snippet exclusion checks and manual template verification."
+}

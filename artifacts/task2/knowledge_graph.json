@@ -1,0 +1,285 @@
+{
+  "record_count": 12,
+  "record_ids": [
+    "sc-2438a5933b0f5db1",
+    "sc-4c4284c9c3e39208",
+    "sc-796c056cd27c4167",
+    "sc-7e4e483983b04ca5",
+    "sc-8fcec41b4f558d04",
+    "sc-ab2a746e4d3deaf9",
+    "sc-abaf0e20b5b849c1",
+    "sc-cda23a965265eca6",
+    "sc-efbf193a24e75f12",
+    "statute-arbitration-extract",
+    "statute-contract-extract",
+    "statute-limitation-extract"
+  ],
+  "node_count": 17,
+  "edge_count": 14,
+  "nodes": [
+    {
+      "id": "sc-2438a5933b0f5db1",
+      "node_type": "judgment",
+      "label": "Oil & Natural Gas Corporation Ltd vs Saw Pipes Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2003-04-17",
+      "word_count": 16418
+    },
+    {
+      "id": "sc-4c4284c9c3e39208",
+      "node_type": "judgment",
+      "label": "Major (Retd.) Inder Singh Rekhi vs Delhi Development Authority",
+      "court": "Supreme Court of India",
+      "decision_date": "1988-03-24",
+      "word_count": 1575
+    },
+    {
+      "id": "sc-796c056cd27c4167",
+      "node_type": "judgment",
+      "label": "Fateh Chand vs Balkishan Das",
+      "court": "Supreme Court of India",
+      "decision_date": "1963-01-15",
+      "word_count": 6590
+    },
+    {
+      "id": "sc-7e4e483983b04ca5",
+      "node_type": "judgment",
+      "label": "Maula Bux vs Union Of India",
+      "court": "Supreme Court of India",
+      "decision_date": "1969-08-19",
+      "word_count": 3538
+    },
+    {
+      "id": "sc-8fcec41b4f558d04",
+      "node_type": "judgment",
+      "label": "Satyabrata Ghose vs Mugneeram Bangur & Co., And Another",
+      "court": "Supreme Court of India",
+      "decision_date": "1953-11-16",
+      "word_count": 7395
+    },
+    {
+      "id": "sc-ab2a746e4d3deaf9",
+      "node_type": "judgment",
+      "label": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd",
+      "court": "Supreme Court of India",
+      "decision_date": "2008-09-18",
+      "word_count": 11098
+    },
+    {
+      "id": "sc-abaf0e20b5b849c1",
+      "node_type": "judgment",
+      "label": "Bharat Sanchar Nigam Limited vs M/S Nortel Networks India Pvt. Ltd.",
+      "court": "Supreme Court of India",
+      "decision_date": "2021-03-10",
+      "word_count": 9285
+    },
+    {
+      "id": "sc-cda23a965265eca6",
+      "node_type": "judgment",
+      "label": "K.K. Modi vs K.N. Modi & Ors",
+      "court": "Supreme Court of India",
+      "decision_date": "1998-02-04",
+      "word_count": 8668
+    },
+    {
+      "id": "sc-efbf193a24e75f12",
+      "node_type": "judgment",
+      "label": "R.L. Kalathia & Co vs State Of Gujarat",
+      "court": "Supreme Court of India",
+      "decision_date": "2011-01-14",
+      "word_count": 3275
+    },
+    {
+      "id": "statute-arbitration-extract",
+      "node_type": "statutory_extract",
+      "label": "Arbitration and Conciliation Act, 1996 - supplied pages 9-10",
+      "court": null,
+      "decision_date": null,
+      "word_count": 1105
+    },
+    {
+      "id": "statute-contract-extract",
+      "node_type": "statutory_extract",
+      "label": "Indian Contract Act, 1872 - supplied pages 29-32",
+      "court": null,
+      "decision_date": null,
+      "word_count": 3166
+    },
+    {
+      "id": "statute-limitation-extract",
+      "node_type": "statutory_extract",
+      "label": "Limitation Act, 1963 - supplied page 10",
+      "court": null,
+      "decision_date": null,
+      "word_count": 664
+    },
+    {
+      "id": "CONTRACT_ACT::SEC_74",
+      "node_type": "legal_section",
+      "label": "Indian Contract Act, 1872 — Section 74"
+    },
+    {
+      "id": "CONTRACT_ACT::SEC_73",
+      "node_type": "legal_section",
+      "label": "Indian Contract Act, 1872 — Section 73"
+    },
+    {
+      "id": "CONTRACT_ACT::SEC_56",
+      "node_type": "legal_section",
+      "label": "Indian Contract Act, 1872 — Section 56"
+    },
+    {
+      "id": "ARBITRATION_ACT::SEC_11",
+      "node_type": "legal_section",
+      "label": "Arbitration and Conciliation Act, 1996 — Section 11"
+    },
+    {
+      "id": "CONCEPT::NO_DUES_CERTIFICATE",
+      "node_type": "legal_concept",
+      "label": "No-Dues / Full-and-Final Settlement Certificate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "statute-contract-extract",
+      "target": "CONTRACT_ACT::SEC_74",
+      "relation": "DEFINES_SECTION",
+      "supporting_doc_id": "statute-contract-extract",
+      "offset_start": 11950,
+      "offset_end": 12284,
+      "exact_quote": "oo late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, \nwhether or not",
+      "note": "Exact statutory heading/extract link."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "CONTRACT_ACT::SEC_74",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 48487,
+      "offset_end": 48717,
+      "exact_quote": "submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the breach of c",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-796c056cd27c4167",
+      "target": "CONTRACT_ACT::SEC_74",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-796c056cd27c4167",
+      "offset_start": 2803,
+      "offset_end": 3028,
+      "exact_quote": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount depo",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-7e4e483983b04ca5",
+      "target": "CONTRACT_ACT::SEC_74",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-7e4e483983b04ca5",
+      "offset_start": 232,
+      "offset_end": 457,
+      "exact_quote": "RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of loss",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "statute-contract-extract",
+      "target": "CONTRACT_ACT::SEC_73",
+      "relation": "DEFINES_SECTION",
+      "supporting_doc_id": "statute-contract-extract",
+      "offset_start": 1986,
+      "offset_end": 2307,
+      "exact_quote": "CONTRACT \n73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compensation for any loss or damage caused to him thereby, which naturally arose in the usual \ncourse of t",
+      "note": "Exact statutory heading/extract link."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "CONTRACT_ACT::SEC_73",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 33737,
+      "offset_end": 33967,
+      "exact_quote": "ibunal, the proceedings or the award. A party may lose the right to object (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and (3).\n\n(2) Serious irregularity means an irregularity of one o",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-2438a5933b0f5db1",
+      "target": "CONTRACT_ACT::SEC_56",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-2438a5933b0f5db1",
+      "offset_start": 70896,
+      "offset_end": 71126,
+      "exact_quote": "strated to be erroneous on the face of it. The Court, in that case, considering Section 56 of the Indian Contract Act held that the Indian Contract Act does not enable a party to a contract to ignore the express provisions thereof",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-8fcec41b4f558d04",
+      "target": "CONTRACT_ACT::SEC_56",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-8fcec41b4f558d04",
+      "offset_start": 360,
+      "offset_end": 585,
+      "exact_quote": ") A 1980 SC1717 (26) A 1980 SC1717 (26)\n\nACT: Indian Contract Act (IX of 1872), s. 56- Agreement to sell land-Doctrine of frustration- Applicability-Doctrine whether applicable in India- Scope of s. 56 Impossible meaning of-",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-796c056cd27c4167",
+      "target": "ARBITRATION_ACT::SEC_11",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-796c056cd27c4167",
+      "offset_start": 2126,
+      "offset_end": 2351,
+      "exact_quote": "n out of Rs. 25,000/- paid by the defendant under the sale agreement, a sum of Rs. 11,250/- and directed that the plaintiff do get from the defendant compensation for use at the rate of Rs. 265/- per mensem. Held, that the Hi",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-ab2a746e4d3deaf9",
+      "target": "ARBITRATION_ACT::SEC_11",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-ab2a746e4d3deaf9",
+      "offset_start": 8745,
+      "offset_end": 8975,
+      "exact_quote": "t's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (Act' for short) in the Bombay High Court. The said petition was resisted by the appellant by r",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-abaf0e20b5b849c1",
+      "target": "ARBITRATION_ACT::SEC_11",
+      "relation": "MENTIONS_SECTION",
+      "supporting_doc_id": "sc-abaf0e20b5b849c1",
+      "offset_start": 354,
+      "offset_end": 584,
+      "exact_quote": "our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under Section 1",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-ab2a746e4d3deaf9",
+      "target": "CONCEPT::NO_DUES_CERTIFICATE",
+      "relation": "DISCUSSES_CONCEPT",
+      "supporting_doc_id": "sc-ab2a746e4d3deaf9",
+      "offset_start": 312,
+      "offset_end": 546,
+      "exact_quote": "volved in this appeal is whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The brief facts:\n\n2. The respondent (Insured) obtained a standard Fire an",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-abaf0e20b5b849c1",
+      "target": "CONCEPT::NO_DUES_CERTIFICATE",
+      "relation": "DISCUSSES_CONCEPT",
+      "supporting_doc_id": "sc-abaf0e20b5b849c1",
+      "offset_start": 49143,
+      "offset_end": 49383,
+      "exact_quote": "unal for decision on merits. Similar would be the position in case of disputed “no-claim certificate” or defence on the plea of novation and “accord and satisfaction”. As observed in Premium Nafta Products Ltd. [Fili Shipping Co. Ltd. v. Pr",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    },
+    {
+      "source": "sc-efbf193a24e75f12",
+      "target": "CONCEPT::NO_DUES_CERTIFICATE",
+      "relation": "DISCUSSES_CONCEPT",
+      "supporting_doc_id": "sc-efbf193a24e75f12",
+      "offset_start": 9343,
+      "offset_end": 9577,
+      "exact_quote": "o an end by completion of the contract work and acceptance of the final bill in full and final satisfaction and after issuance a No Due Certificate' by the contractor, can\n\nany party to the contract raise any dispute for reference to",
+      "note": "Mentioned in judgment text (does not imply agreement or current law)."
+    }
+  ],
+  "note": "Small public-only knowledge graph built from 12 corpus records (3 statutory extracts + 9 Supreme Court judgments). Every edge stores an exact verbatim quote and offsets. Disambiguation: section nodes are Act-qualified (e.g., CONTRACT_ACT::SEC_74)."
+}

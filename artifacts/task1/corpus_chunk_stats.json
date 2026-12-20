@@ -1,0 +1,11 @@
+{
+  "corpus_records": 244,
+  "corpus_words": 1000000,
+  "passage_count": 7193,
+  "target_words_per_passage": 180,
+  "overlap_words": 40,
+  "recleaned": false,
+  "offset_unit": "Unicode codepoints, zero-based, end-exclusive",
+  "statute_records": 3,
+  "judgment_records": 241
+}

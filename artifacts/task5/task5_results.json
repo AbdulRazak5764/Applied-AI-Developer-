@@ -1,0 +1,90 @@
+{
+  "hardware": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cpu_count": 16,
+    "total_ram_gib": 15.7
+  },
+  "benchmark_setup": {
+    "operation": "Run all 10 public search queries (Q01-Q10) end-to-end against 244 records / 1,000,000 words / 7,193 passages",
+    "repeats": 3,
+    "cache_note": "No query-result cache used; measures cold query execution over in-memory corpus/indexes."
+  },
+  "before_naive_rescan": {
+    "description": "Per-query linear scan re-tokenizing all 7,193 passages on every request",
+    "run_times_ms_10q": [
+      9735.76,
+      10010.19,
+      10043.23
+    ],
+    "mean_ms_10q": 9929.73,
+    "median_ms_10q": 10010.19,
+    "mean_ms_per_query": 992.97,
+    "rss_ram_mib": 349.8
+  },
+  "after_indexed_hybrid": {
+    "description": "Pre-indexed BM25 inverted postings + vectorized LSA 256-d matrix multiply + RRF fusion",
+    "run_times_ms_10q": [
+      1460.73,
+      1427.82,
+      1520.77
+    ],
+    "mean_ms_10q": 1469.77,
+    "median_ms_10q": 1460.73,
+    "mean_ms_per_query": 146.98,
+    "rss_ram_mib": 350.04,
+    "hybrid_doc_recall@5": 1.0,
+    "hybrid_doc_mrr@5": 0.875
+  },
+  "comparison": {
+    "speedup_x": 6.76,
+    "latency_reduction_pct": 85.2,
+    "ram_delta_mib": 0.68,
+    "kept_change": true,
+    "reason": "Massive speedup over 7,193 passages with Doc Recall@5=1.0000 and modest RAM overhead."
+  },
+  "isolation_and_revision": {
+    "scope_a": {
+      "files_count": 3,
+      "minutes_accessible": false,
+      "has_a_cedar_741": true
+    },
+    "scope_b": {
+      "files_count": 2,
+      "minutes_accessible": false,
+      "leaks_a_cedar_741": false,
+      "leaks_a_meeting": false,
+      "leaks_a_files": false,
+      "invoice_summary": "Client B (Malabar Trading vs Coastal Devices) — Invoice INV-2026-017: B1. Malabar Trading has a supplier dispute with Coastal Devices concerning invoice INV-2026-017 for INR 480,000. This note records the account for this client only. | B4. Coastal Devices responds to Malabar Trading concerning invoice INV-2026-017 for INR 480,000.",
+      "isolation_passed": true
+    },
+    "revision_check": {
+      "response_v1_payment_date": "2026-03-28",
+      "response_v2_payment_date": "2026-03-30",
+      "petition_payment_date_after_v2": "missing",
+      "old_v1_citation_preserved": true,
+      "revision_passed": true
+    }
+  },
+  "simulated_failures": {
+    "unreadable_pdf": {
+      "status": "error",
+      "mode": "unreadable_pdf",
+      "failed_step": "task1_ingest.extract_pdf_page",
+      "error_type": "FileNotFoundError",
+      "user_message": "Could not read the selected PDF file. No fabricated text or answer was generated. Please verify the file path or upload a valid PDF and retry.",
+      "diagnostic_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Shaik.AbdulRazak\\Downloads\\Applied_AI_Student_Pack(5)\\Applied_AI_Student_Pack\\vaidh\\task5_dependability.py\", line 139, in simulate_failure\n    raise FileNotFoundError(\n        f\"Source PDF is missing or unreadable: {fake_path.relative_to(ROOT_DIR)}\"\n    )\nFileNotFoundError: Source PDF is missing or unreadable: data\\matters\\matter-a\\corrupted_missing_file.pdf\n",
+      "elapsed_ms": 3.2
+    },
+    "unavailable_model": {
+      "status": "limited_fallback",
+      "mode": "unavailable_model",
+      "failed_step": "task4_meeting.load_checkpoint",
+      "error_type": "OSError",
+      "user_message": "Preferred fine-tuned meeting role model is unavailable. Vaidh will NOT invent predicted roles; please run scripts/train_task4_meeting.py to restore the checkpoint.",
+      "diagnostic_trace": "Traceback (most recent call last):\n  File \"C:\\Users\\Shaik.AbdulRazak\\Downloads\\Applied_AI_Student_Pack(5)\\Applied_AI_Student_Pack\\vaidh\\task5_dependability.py\", line 161, in simulate_failure\n    raise OSError(f\"Model checkpoint directory not found: {fake_model_dir}\")\nOSError: Model checkpoint directory not found: C:\\Users\\Shaik.AbdulRazak\\Downloads\\Applied_AI_Student_Pack(5)\\Applied_AI_Student_Pack\\artifacts\\task4\\missing_checkpoint_dir\n",
+      "elapsed_ms": 1.77
+    }
+  },
+  "growth_analysis": "If the corpus grew 100x (~100M words / ~720k passages), brute-force dense matrix multiplication (N x 256 float32 ~ 737 MB) and TF-IDF/SVD index build time would become the first bottlenecks. An approximate nearest-neighbor index (FAISS IVF/HNSW) would cut query time to sub-millisecond, and a GPU would primarily accelerate neural embedding/reranker inference and Task 4 fine-tuning rather than BM25 postings lookup."
+}

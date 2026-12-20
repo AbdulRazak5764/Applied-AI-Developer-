@@ -1,0 +1,1483 @@
+{
+  "index_stats": {
+    "sparse_records_indexed": 244,
+    "sparse_words_indexed": 1000000,
+    "sparse_passages_indexed": 7193,
+    "dense_records_indexed": 244,
+    "dense_words_indexed": 1000000,
+    "dense_passages_indexed": 7193,
+    "dense_encoder": "TF-IDF + TruncatedSVD (256-d L2-normalized LSA embeddings)",
+    "dense_explained_variance": 0.2346,
+    "sparse_method": "BM25Okapi (k1=1.5, b=0.75)",
+    "hybrid_method": "Reciprocal Rank Fusion (RRF, k=60) over Sparse + Dense top-100"
+  },
+  "overlap_threshold": 0.25,
+  "q10_derived": {
+    "derived_question": "Can a contractor claim unpaid money after signing a no-dues certificate if it disputes that the certificate was voluntary and denies that the invoice was fully settled, including law supporting and limiting further claims?",
+    "detected_issues": [
+      "disputed no-dues certificate",
+      "alleged lack of free consent / voluntariness",
+      "full-and-final settlement",
+      "further unpaid payment claim"
+    ],
+    "source_method": "dynamic_petition_issue_extraction"
+  },
+  "methods": {
+    "sparse": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-2438a5933b0f5db1",
+          "top5_docs": [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.5,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 2
+        },
+        {
+          "query_id": "Q02",
+          "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-796c056cd27c4167",
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.25,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 4,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q03",
+          "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-2438a5933b0f5db1",
+          "top5_docs": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.3333,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 3
+        },
+        {
+          "query_id": "Q04",
+          "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-efbf193a24e75f12",
+          "top5_docs": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q05",
+          "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-4c4284c9c3e39208",
+          "top5_docs": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6",
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q06",
+          "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-abaf0e20b5b849c1",
+          "top5_docs": [
+            "sc-abaf0e20b5b849c1",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q07",
+          "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-8fcec41b4f558d04",
+          "top5_docs": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.25,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 4
+        },
+        {
+          "query_id": "Q08",
+          "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-cda23a965265eca6",
+          "top5_docs": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q09",
+          "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+          "filters": {
+            "court": null,
+            "decision_date_to": null,
+            "document_type": "statutory_extract"
+          },
+          "excluded_stats": {
+            "document_type": 7157
+          },
+          "top1_doc": "statute-contract-extract",
+          "top5_docs": [
+            "statute-contract-extract"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q10",
+          "question": "Can a contractor claim unpaid money after signing a no-dues certificate if it disputes that the certificate was voluntary and denies that the invoice was fully settled, including law supporting and limiting further claims?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-ab2a746e4d3deaf9",
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.5,
+          "passage_mrr@5": 0.2,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 5
+        }
+      ],
+      "avg_doc_recall@5": 1.0,
+      "avg_doc_mrr@5": 0.875,
+      "avg_passage_recall@5": 0.75,
+      "avg_passage_mrr@5": 0.5283
+    },
+    "dense": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-796c056cd27c4167",
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q02",
+          "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-2438a5933b0f5db1",
+          "top5_docs": [
+            "sc-2438a5933b0f5db1",
+            "sc-796c056cd27c4167",
+            "sc-26aa2adfaf277f30"
+          ],
+          "doc_recall@5": 0.0,
+          "doc_mrr@5": 0.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 0,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q03",
+          "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-2438a5933b0f5db1",
+          "top5_docs": [
+            "sc-2438a5933b0f5db1"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q04",
+          "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-ab2a746e4d3deaf9",
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.3333,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 3,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q05",
+          "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-4c4284c9c3e39208",
+          "top5_docs": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-71a194b827fe7b96"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q06",
+          "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-abaf0e20b5b849c1",
+          "top5_docs": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q07",
+          "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-03d72be4fab2889e",
+          "top5_docs": [
+            "sc-03d72be4fab2889e",
+            "sc-8fcec41b4f558d04"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q08",
+          "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-f779aac6b4d00d4a",
+          "top5_docs": [
+            "sc-f779aac6b4d00d4a",
+            "sc-cda23a965265eca6",
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.5,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 2
+        },
+        {
+          "query_id": "Q09",
+          "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+          "filters": {
+            "court": null,
+            "decision_date_to": null,
+            "document_type": "statutory_extract"
+          },
+          "excluded_stats": {
+            "document_type": 7157
+          },
+          "top1_doc": "statute-contract-extract",
+          "top5_docs": [
+            "statute-contract-extract"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q10",
+          "question": "Can a contractor claim unpaid money after signing a no-dues certificate if it disputes that the certificate was voluntary and denies that the invoice was fully settled, including law supporting and limiting further claims?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-ab2a746e4d3deaf9",
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-1960f26d3bf0e07d"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        }
+      ],
+      "avg_doc_recall@5": 0.9,
+      "avg_doc_mrr@5": 0.7333,
+      "avg_passage_recall@5": 0.4,
+      "avg_passage_mrr@5": 0.35
+    },
+    "hybrid": {
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-796c056cd27c4167",
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q02",
+          "question": "When loss from a broken supply contract can be calculated, what evidence must the party claiming compensation provide?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-796c056cd27c4167",
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.25,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 4,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q03",
+          "question": "Can agreed damages be recovered where it is difficult to prove exact loss and the amount is a genuine pre-estimate?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-2438a5933b0f5db1",
+          "top5_docs": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.5,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 2
+        },
+        {
+          "query_id": "Q04",
+          "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-ab2a746e4d3deaf9",
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.25,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 4
+        },
+        {
+          "query_id": "Q05",
+          "question": "When does a dispute arise for arbitration after a payment claim, and is mere failure to pay enough?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-4c4284c9c3e39208",
+          "top5_docs": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q06",
+          "question": "How does the judgment discuss refusing arbitration referral where the claims are ex facie time-barred?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-abaf0e20b5b849c1",
+          "top5_docs": [
+            "sc-abaf0e20b5b849c1"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q07",
+          "question": "Does impossibility under Section 56 mean only physical or literal impossibility?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-8fcec41b4f558d04",
+          "top5_docs": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q08",
+          "question": "What features distinguish an arbitration agreement from a different form of expert decision?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": "2005-12-31",
+            "document_type": null
+          },
+          "excluded_stats": {
+            "decision_date": 3233,
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-cda23a965265eca6",
+          "top5_docs": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q09",
+          "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+          "filters": {
+            "court": null,
+            "decision_date_to": null,
+            "document_type": "statutory_extract"
+          },
+          "excluded_stats": {
+            "document_type": 7157
+          },
+          "top1_doc": "statute-contract-extract",
+          "top5_docs": [
+            "statute-contract-extract"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q10",
+          "question": "Can a contractor claim unpaid money after signing a no-dues certificate if it disputes that the certificate was voluntary and denies that the invoice was fully settled, including law supporting and limiting further claims?",
+          "filters": {
+            "court": "Supreme Court of India",
+            "decision_date_to": null,
+            "document_type": null
+          },
+          "excluded_stats": {
+            "missing_court_metadata": 36
+          },
+          "top1_doc": "sc-ab2a746e4d3deaf9",
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        }
+      ],
+      "avg_doc_recall@5": 1.0,
+      "avg_doc_mrr@5": 0.875,
+      "avg_passage_recall@5": 0.6,
+      "avg_passage_mrr@5": 0.475
+    }
+  },
+  "graph_comparison": {
+    "chosen_queries": [
+      "Q01",
+      "Q04",
+      "Q09"
+    ],
+    "graph_record_count": 12,
+    "graph_node_count": 17,
+    "graph_edge_count": 14,
+    "graph_record_ids": [
+      "sc-2438a5933b0f5db1",
+      "sc-4c4284c9c3e39208",
+      "sc-796c056cd27c4167",
+      "sc-7e4e483983b04ca5",
+      "sc-8fcec41b4f558d04",
+      "sc-ab2a746e4d3deaf9",
+      "sc-abaf0e20b5b849c1",
+      "sc-cda23a965265eca6",
+      "sc-efbf193a24e75f12",
+      "statute-arbitration-extract",
+      "statute-contract-extract",
+      "statute-limitation-extract"
+    ],
+    "base_method": "hybrid",
+    "avg_doc_recall@5_off": 1.0,
+    "avg_doc_recall@5_on": 1.0,
+    "avg_doc_mrr@5_off": 0.8333,
+    "avg_doc_mrr@5_on": 0.75,
+    "avg_passage_recall@5_off": 1.0,
+    "avg_passage_recall@5_on": 0.6667,
+    "avg_passage_mrr@5_off": 0.75,
+    "avg_passage_mrr@5_on": 0.6667,
+    "per_query": [
+      {
+        "query_id": "Q01",
+        "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+        "off": {
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        "on": {
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-8fcec41b4f558d04",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        "paths_examined": [
+          {
+            "path": "sc-796c056cd27c4167 -> CONTRACT_ACT::SEC_74 -> sc-7e4e483983b04ca5",
+            "hop1_relation": "MENTIONS_SECTION",
+            "hop1_quote": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of l",
+            "filter_note": "169 candidate passages excluded by active court/date/type filters."
+          },
+          {
+            "path": "sc-796c056cd27c4167 -> CONTRACT_ACT::SEC_74 -> statute-contract-extract",
+            "hop1_relation": "MENTIONS_SECTION",
+            "hop1_quote": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount",
+            "hop2_relation": "DEFINES_SECTION",
+            "hop2_quote": "oo late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract c",
+            "filter_note": "169 candidate passages excluded by active court/date/type filters."
+          },
+          {
+            "path": "sc-796c056cd27c4167 -> ARBITRATION_ACT::SEC_11 -> sc-ab2a746e4d3deaf9",
+            "hop1_relation": "MENTIONS_SECTION",
+            "hop1_quote": "n out of Rs. 25,000/- paid by the defendant under the sale agreement, a sum of Rs. 11,250/- and directed that the plaintiff do get from the defendant compensation for use at the rate of Rs. 265/- per mensem. Held, that t",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "t's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (Act' for short) in the Bombay High Court. The said petition was resisted by the appe",
+            "filter_note": "169 candidate passages excluded by active court/date/type filters."
+          }
+        ],
+        "answer_off": {
+          "sufficient": true,
+          "answer_sentences": [
+            {
+              "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+              "role": "supporting_evidence",
+              "document_id": "sc-26aa2adfaf277f30",
+              "passage_id": "sc-26aa2adfaf277f30::p0009",
+              "offset_start": 7277,
+              "offset_end": 8269,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty.",
+              "role": "supporting_evidence",
+              "document_id": "sc-796c056cd27c4167",
+              "passage_id": "sc-796c056cd27c4167::p0036",
+              "offset_start": 28970,
+              "offset_end": 30053,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+              "role": "supporting_evidence",
+              "document_id": "sc-7e4e483983b04ca5",
+              "passage_id": "sc-7e4e483983b04ca5::p0014",
+              "offset_start": 11359,
+              "offset_end": 12370,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of tile case.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "sc-796c056cd27c4167",
+              "passage_id": "sc-796c056cd27c4167::p0029",
+              "offset_start": 23315,
+              "offset_end": 24393,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.",
+              "role": "supporting_evidence",
+              "document_id": "sc-2438a5933b0f5db1",
+              "passage_id": "sc-2438a5933b0f5db1::p0073",
+              "offset_start": 59798,
+              "offset_end": 60865,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            }
+          ],
+          "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+        },
+        "answer_on": {
+          "sufficient": true,
+          "answer_sentences": [
+            {
+              "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+              "role": "supporting_evidence",
+              "document_id": "sc-26aa2adfaf277f30",
+              "passage_id": "sc-26aa2adfaf277f30::p0009",
+              "offset_start": 7277,
+              "offset_end": 8269,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty.",
+              "role": "supporting_evidence",
+              "document_id": "sc-796c056cd27c4167",
+              "passage_id": "sc-796c056cd27c4167::p0036",
+              "offset_start": 28970,
+              "offset_end": 30053,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of tile case.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "sc-796c056cd27c4167",
+              "passage_id": "sc-796c056cd27c4167::p0029",
+              "offset_start": 23315,
+              "offset_end": 24393,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+              "role": "supporting_evidence",
+              "document_id": "sc-796c056cd27c4167",
+              "passage_id": "sc-796c056cd27c4167::p0029",
+              "offset_start": 23315,
+              "offset_end": 24393,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.",
+              "role": "supporting_evidence",
+              "document_id": "sc-2438a5933b0f5db1",
+              "passage_id": "sc-2438a5933b0f5db1::p0073",
+              "offset_start": 59798,
+              "offset_end": 60865,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            }
+          ],
+          "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+        }
+      },
+      {
+        "query_id": "Q04",
+        "question": "Does giving a no-dues certificate or accepting a final bill always prevent a contractor from raising a genuine further claim?",
+        "off": {
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.25,
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 4
+        },
+        "on": {
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.25,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-abaf0e20b5b849c1",
+            "sc-796c056cd27c4167",
+            "sc-efbf193a24e75f12"
+          ],
+          "first_doc_hit_rank": 4,
+          "first_passage_hit_rank": 0
+        },
+        "paths_examined": [
+          {
+            "path": "sc-ab2a746e4d3deaf9 -> CONCEPT::NO_DUES_CERTIFICATE -> sc-abaf0e20b5b849c1",
+            "hop1_relation": "DISCUSSES_CONCEPT",
+            "hop1_quote": "volved in this appeal is whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The brief facts:\n\n2. The respondent (Insured) obtained a st",
+            "hop2_relation": "DISCUSSES_CONCEPT",
+            "hop2_quote": "unal for decision on merits. Similar would be the position in case of disputed “no-claim certificate” or defence on the plea of novation and “accord and satisfaction”. As observed in Premium Nafta Products Ltd. [Fili Shi",
+            "filter_note": "All traversed candidates satisfied active filters."
+          },
+          {
+            "path": "sc-ab2a746e4d3deaf9 -> ARBITRATION_ACT::SEC_11 -> sc-796c056cd27c4167",
+            "hop1_relation": "MENTIONS_SECTION",
+            "hop1_quote": "t's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (Act' for short) in the Bombay High Court. The said petition was resisted by the appe",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "n out of Rs. 25,000/- paid by the defendant under the sale agreement, a sum of Rs. 11,250/- and directed that the plaintiff do get from the defendant compensation for use at the rate of Rs. 265/- per mensem. Held, that t",
+            "filter_note": "All traversed candidates satisfied active filters."
+          },
+          {
+            "path": "sc-ab2a746e4d3deaf9 -> ARBITRATION_ACT::SEC_11 -> sc-abaf0e20b5b849c1",
+            "hop1_relation": "MENTIONS_SECTION",
+            "hop1_quote": "t's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (Act' for short) in the Bombay High Court. The said petition was resisted by the appe",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "our consideration: (i) the period of limitation for filing an application under Section 11 of the Arbitration and Conciliation Act, 1996 (“the 1996 Act”); and (ii) whether the Court may refuse to make the reference under",
+            "filter_note": "All traversed candidates satisfied active filters."
+          }
+        ],
+        "answer_off": {
+          "sufficient": true,
+          "answer_sentences": [
+            {
+              "text": "(iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "sc-efbf193a24e75f12",
+              "passage_id": "sc-efbf193a24e75f12::p0018",
+              "offset_start": 14769,
+              "offset_end": 15846,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof.",
+              "role": "supporting_evidence",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+              "offset_start": 48804,
+              "offset_end": 49910,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "The High Court has also accepted the claim of the State that by the conduct of the plaintiff in accepting the final bill and the Department has made full payment to the plaintiff, sending statutory notice and filing suit for recovery of the differential amount was barred by the principle of estoppel.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "sc-efbf193a24e75f12",
+              "passage_id": "sc-efbf193a24e75f12::p0009",
+              "offset_start": 7309,
+              "offset_end": 8339,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.",
+              "role": "supporting_evidence",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+              "offset_start": 48804,
+              "offset_end": 49910,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "A bill shall be submitted by the contractor each month on or before the date fixed by the engineer in charge for all work executed in the previous months and the engineer in charge shall take or caused to be taken the requisite measurement for the purpose of having the same verified, and the claim, so far as it is admissible, shall be adjusted, if possible within 10 days from the presentation of the bill.",
+              "role": "supporting_evidence",
+              "document_id": "sc-efbf193a24e75f12",
+              "passage_id": "sc-efbf193a24e75f12::p0008",
+              "offset_start": 6524,
+              "offset_end": 7524,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            }
+          ],
+          "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+        },
+        "answer_on": {
+          "sufficient": true,
+          "answer_sentences": [
+            {
+              "text": "(iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing No Due Certificate'.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "sc-efbf193a24e75f12",
+              "passage_id": "sc-efbf193a24e75f12::p0018",
+              "offset_start": 14769,
+              "offset_end": 15846,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by No claim certificate' or demanding a reference to arbitration in respect thereof.",
+              "role": "supporting_evidence",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+              "offset_start": 48804,
+              "offset_end": 49910,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "Constructions, observed that such a clause in contract would not be an absolute bar to a contractor raising claims which were genuine, even after submission of a no-claim certificate.",
+              "role": "supporting_evidence",
+              "document_id": "sc-ab2a746e4d3deaf9",
+              "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+              "offset_start": 48804,
+              "offset_end": 49910,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "A bill shall be submitted by the contractor each month on or before the date fixed by the engineer in charge for all work executed in the previous months and the engineer in charge shall take or caused to be taken the requisite measurement for the purpose of having the same verified, and the claim, so far as it is admissible, shall be adjusted, if possible within 10 days from the presentation of the bill.",
+              "role": "supporting_evidence",
+              "document_id": "sc-efbf193a24e75f12",
+              "passage_id": "sc-efbf193a24e75f12::p0008",
+              "offset_start": 6524,
+              "offset_end": 7524,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\".",
+              "role": "supporting_evidence",
+              "document_id": "sc-efbf193a24e75f12",
+              "passage_id": "sc-efbf193a24e75f12::p0018",
+              "offset_start": 14769,
+              "offset_end": 15846,
+              "pdf_page": null,
+              "retrieval_source": "hybrid"
+            }
+          ],
+          "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+        }
+      },
+      {
+        "query_id": "Q09",
+        "question": "In the supplied Indian Contract Act extract, what compensation does Section 74 describe when a contract names a penalty or a sum payable on breach?",
+        "off": {
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "top5_docs": [
+            "statute-contract-extract"
+          ],
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        "on": {
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "top5_docs": [
+            "statute-contract-extract"
+          ],
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        "paths_examined": [
+          {
+            "path": "statute-contract-extract -> CONTRACT_ACT::SEC_73 -> sc-2438a5933b0f5db1",
+            "hop1_relation": "DEFINES_SECTION",
+            "hop1_quote": "CONTRACT \n73.Compensation for loss or damage caused by breach of contract.—When a contract has been \nbroken, the party who suffers by such breach is entitled to receive, from the party who has broken the \ncontract, compe",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "ibunal, the proceedings or the award. A party may lose the right to object (see Section 73) and the right to apply is subject to the restrictions in [section 70(2)] and (3).\n\n(2) Serious irregularity means an irregularit",
+            "filter_note": "189 candidate passages excluded by active court/date/type filters."
+          },
+          {
+            "path": "statute-contract-extract -> CONTRACT_ACT::SEC_74 -> sc-796c056cd27c4167",
+            "hop1_relation": "DEFINES_SECTION",
+            "hop1_quote": "oo late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract c",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount",
+            "filter_note": "189 candidate passages excluded by active court/date/type filters."
+          },
+          {
+            "path": "statute-contract-extract -> CONTRACT_ACT::SEC_74 -> sc-2438a5933b0f5db1",
+            "hop1_relation": "DEFINES_SECTION",
+            "hop1_quote": "oo late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract c",
+            "hop2_relation": "MENTIONS_SECTION",
+            "hop2_quote": "submitted that it is settled law that for the breach of contract provisions of Section 74 of the Contract Act would be applicable and compensation / damages could be awarded only if the loss is suffered because of the br",
+            "filter_note": "189 candidate passages excluded by active court/date/type filters."
+          }
+        ],
+        "answer_off": {
+          "sufficient": true,
+          "answer_sentences": [
+            {
+              "text": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0015",
+              "offset_start": 11352,
+              "offset_end": 12335,
+              "pdf_page": 31,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0016",
+              "offset_start": 12117,
+              "offset_end": 13204,
+              "pdf_page": 31,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach.",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0019",
+              "offset_start": 14541,
+              "offset_end": 15558,
+              "pdf_page": 32,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0019",
+              "offset_start": 14541,
+              "offset_end": 15558,
+              "pdf_page": 32,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "(c)A gives a recognizance binding him in a penalty of Rs.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0017",
+              "offset_start": 12954,
+              "offset_end": 13999,
+              "pdf_page": 31,
+              "retrieval_source": "hybrid"
+            }
+          ],
+          "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+        },
+        "answer_on": {
+          "sufficient": true,
+          "answer_sentences": [
+            {
+              "text": "Compensation for breach of contract where penalty stipulated for.—1[When a contract has been broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0015",
+              "offset_start": 11352,
+              "offset_end": 12335,
+              "pdf_page": 31,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "be paid in case of such breach, or if the contract contains any other stipulation by way of penalty, the party complaining of the breach is entitled, whether or not actual damage or loss is proved to have been caused thereby, to receive from the party who has broken the contract reasonable compensation not exceeding the amount so named or, as the case may be, the penalty stipulated for.",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0016",
+              "offset_start": 12117,
+              "offset_end": 13204,
+              "pdf_page": 31,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "This is a stipulation by way of penalty, and B is only entitled to reasonable compensation in case of breach.",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0019",
+              "offset_start": 14541,
+              "offset_end": 15558,
+              "pdf_page": 32,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "This is a stipulation by way of penalty.] 75.Party rightfully rescinding contract, entitled to compensation.—A person who rightfully rescinds a contract is",
+              "role": "supporting_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0019",
+              "offset_start": 14541,
+              "offset_end": 15558,
+              "pdf_page": 32,
+              "retrieval_source": "hybrid"
+            },
+            {
+              "text": "(c)A gives a recognizance binding him in a penalty of Rs.",
+              "role": "limiting_or_qualifying_evidence",
+              "document_id": "statute-contract-extract",
+              "passage_id": "statute-contract-extract::p0017",
+              "offset_start": 12954,
+              "offset_end": 13999,
+              "pdf_page": 31,
+              "retrieval_source": "hybrid"
+            }
+          ],
+          "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+        }
+      }
+    ]
+  },
+  "sample_graph_trace": {
+    "query_id": "Q01",
+    "question": "What limit does Section 74 place on compensation for a contractual penalty?",
+    "off": {
+      "doc_recall@5": 1.0,
+      "doc_mrr@5": 1.0,
+      "passage_recall@5": 1.0,
+      "passage_mrr@5": 1.0,
+      "top5_docs": [
+        "sc-796c056cd27c4167",
+        "sc-2438a5933b0f5db1",
+        "sc-26aa2adfaf277f30",
+        "sc-7e4e483983b04ca5"
+      ],
+      "first_doc_hit_rank": 1,
+      "first_passage_hit_rank": 1
+    },
+    "on": {
+      "doc_recall@5": 1.0,
+      "doc_mrr@5": 1.0,
+      "passage_recall@5": 1.0,
+      "passage_mrr@5": 1.0,
+      "top5_docs": [
+        "sc-796c056cd27c4167",
+        "sc-8fcec41b4f558d04",
+        "sc-2438a5933b0f5db1",
+        "sc-26aa2adfaf277f30",
+        "sc-7e4e483983b04ca5"
+      ],
+      "first_doc_hit_rank": 1,
+      "first_passage_hit_rank": 1
+    },
+    "paths_examined": [
+      {
+        "path": "sc-796c056cd27c4167 -> CONTRACT_ACT::SEC_74 -> sc-7e4e483983b04ca5",
+        "hop1_relation": "MENTIONS_SECTION",
+        "hop1_quote": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount",
+        "hop2_relation": "MENTIONS_SECTION",
+        "hop2_quote": "RF 1970 SC1986 (33) F 1973 SC1098 (3,4)\n\nACT: Indian Contract Act (9 of 1872), s. 74 Deposit of money as guarantee for due performance of contract for supply of goods-Breach of contract--Forfeiture of deposit--Proof of l",
+        "filter_note": "169 candidate passages excluded by active court/date/type filters."
+      },
+      {
+        "path": "sc-796c056cd27c4167 -> CONTRACT_ACT::SEC_74 -> statute-contract-extract",
+        "hop1_relation": "MENTIONS_SECTION",
+        "hop1_quote": "but only to award reasonable compensation is statutorily imposed upon courts by s. 74 of the Indian Contract Act. In all cases, therefore, where there is a stipulation in the nature of penalty for forfeiture of an amount",
+        "hop2_relation": "DEFINES_SECTION",
+        "hop2_quote": "oo late. \n74. Compensation for breach of contract where penalty stipulated for.—1[When a contract has \nbeen broken, if a sum is named in the contract as the amount to be paid in case of such breach, or if the \ncontract c",
+        "filter_note": "169 candidate passages excluded by active court/date/type filters."
+      },
+      {
+        "path": "sc-796c056cd27c4167 -> ARBITRATION_ACT::SEC_11 -> sc-ab2a746e4d3deaf9",
+        "hop1_relation": "MENTIONS_SECTION",
+        "hop1_quote": "n out of Rs. 25,000/- paid by the defendant under the sale agreement, a sum of Rs. 11,250/- and directed that the plaintiff do get from the defendant compensation for use at the rate of Rs. 265/- per mensem. Held, that t",
+        "hop2_relation": "MENTIONS_SECTION",
+        "hop2_quote": "t's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (Act' for short) in the Bombay High Court. The said petition was resisted by the appe",
+        "filter_note": "169 candidate passages excluded by active court/date/type filters."
+      }
+    ],
+    "answer_off": {
+      "sufficient": true,
+      "answer_sentences": [
+        {
+          "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          "role": "supporting_evidence",
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0009",
+          "offset_start": 7277,
+          "offset_end": 8269,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty.",
+          "role": "supporting_evidence",
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0036",
+          "offset_start": 28970,
+          "offset_end": 30053,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "74 reasonable compensation not exceeding the penalty stipulated for.\" The Court also observed: \"It was urged that the section deals in terms with the right to receive from the party who has broken the contract reasonable compensation and not the right to forfeit what has already been received by the party aggrieved.",
+          "role": "supporting_evidence",
+          "document_id": "sc-7e4e483983b04ca5",
+          "passage_id": "sc-7e4e483983b04ca5::p0014",
+          "offset_start": 11359,
+          "offset_end": 12370,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of tile case.",
+          "role": "limiting_or_qualifying_evidence",
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0029",
+          "offset_start": 23315,
+          "offset_end": 24393,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.",
+          "role": "supporting_evidence",
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0073",
+          "offset_start": 59798,
+          "offset_end": 60865,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        }
+      ],
+      "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+    },
+    "answer_on": {
+      "sufficient": true,
+      "answer_sentences": [
+        {
+          "text": "The measure of damages in the case of breach of a stipulation by way of penalty is by Section 74 reasonable compensation not exceeding the penalty stipulated for.",
+          "role": "supporting_evidence",
+          "document_id": "sc-26aa2adfaf277f30",
+          "passage_id": "sc-26aa2adfaf277f30::p0009",
+          "offset_start": 7277,
+          "offset_end": 8269,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "Section 74 declares the law as to liability upon breach of contract where compensation is by agreement of the parties predetermined, or where there is a stipulation by way of penalty.",
+          "role": "supporting_evidence",
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0036",
+          "offset_start": 28970,
+          "offset_end": 30053,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "In assessing damages the Court has, subject to the limit of the penalty stipulated, jurisdiction to award such compensation as it deems reasonable having regard to all the circumstances of tile case.",
+          "role": "limiting_or_qualifying_evidence",
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0029",
+          "offset_start": 23315,
+          "offset_end": 24393,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "74 reasonable compensation not exceeding the penalty stipulated for.",
+          "role": "supporting_evidence",
+          "document_id": "sc-796c056cd27c4167",
+          "passage_id": "sc-796c056cd27c4167::p0029",
+          "offset_start": 23315,
+          "offset_end": 24393,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        },
+        {
+          "text": "to claim of remaining sum of Rs.24000/-, the Court referred to Section 74 of Indian Contract Act and observed that Section 74 deals with the measure of damages in two classes of cases (i) where the contract names a sum to be paid in case of breach, and (ii) where the contract contains any other stipulation by way of penalty.",
+          "role": "supporting_evidence",
+          "document_id": "sc-2438a5933b0f5db1",
+          "passage_id": "sc-2438a5933b0f5db1::p0073",
+          "offset_start": 59798,
+          "offset_end": 60865,
+          "pdf_page": null,
+          "retrieval_source": "hybrid"
+        }
+      ],
+      "note": "Extractive answer assembled directly from retrieved source sentences (no hallucinated synthesis). Each statement links to its source document, passage ID, and exact character offsets."
+    }
+  }
+}

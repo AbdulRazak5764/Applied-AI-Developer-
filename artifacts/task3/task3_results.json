@@ -1,0 +1,788 @@
+{
+  "dataset_summary": {
+    "total_pairs": 83,
+    "train_pairs": 65,
+    "val_pairs": 18,
+    "distinct_questions": 18,
+    "train_questions": 14,
+    "val_questions": 4,
+    "distinct_case_families": 18,
+    "train_case_families": [
+      "family-062006e9b68eb783",
+      "family-1147a3407225da31",
+      "family-24c10e53ca5af7af",
+      "family-33e1f2303dc90777",
+      "family-4f8ab34353377c78",
+      "family-516119d17d5c3806",
+      "family-76883bf2854a2208",
+      "family-8af613e8043afb21",
+      "family-8d7e404719b57e7b",
+      "family-944b723c7f066c92",
+      "family-a330c08ff684ecce",
+      "family-a5bb2ef3487392d4",
+      "family-cbd21ae74d7a7188",
+      "family-d0fa1c42a35dfe4d"
+    ],
+    "val_case_families": [
+      "family-373b4df3a16327d6",
+      "family-447313ed3f5100bf",
+      "family-5051b78ed81fd246",
+      "family-ab22d093a3039d74"
+    ],
+    "positive_pairs": 29,
+    "negative_pairs": 54,
+    "hard_negative_pairs": 36
+  },
+  "ablation": {
+    "single_change": "Training objective: Pointwise Binary Cross-Entropy (LogReg) vs Pairwise RankNet-style logistic difference (x_pos - x_neg)",
+    "held_fixed": "10 features, StandardScaler, L2 regularization family, 72 checked pairs, whole-family train/val split, validation MRR@5 selection",
+    "reference_method": "Burges et al. (2005), Learning to Rank using Gradient Descent (ICML 2005)"
+  },
+  "feature_names": [
+    "dense_cosine",
+    "unigram_recall",
+    "unigram_precision",
+    "unigram_jaccard",
+    "bigram_overlap",
+    "idf_weighted_overlap",
+    "exact_3gram_hit",
+    "legal_section_match",
+    "negation_alignment",
+    "length_ratio_norm"
+  ],
+  "tuning_logs": [
+    {
+      "config": "pointwise_bce",
+      "C": 0.05,
+      "val_mrr@5": 0.7083,
+      "val_acc": 0.7778,
+      "val_questions": 4
+    },
+    {
+      "config": "pointwise_bce",
+      "C": 0.25,
+      "val_mrr@5": 0.6667,
+      "val_acc": 0.6667,
+      "val_questions": 4
+    },
+    {
+      "config": "pointwise_bce",
+      "C": 1.0,
+      "val_mrr@5": 0.6667,
+      "val_acc": 0.7778,
+      "val_questions": 4
+    },
+    {
+      "config": "pointwise_bce",
+      "C": 4.0,
+      "val_mrr@5": 0.6667,
+      "val_acc": 0.7222,
+      "val_questions": 4
+    },
+    {
+      "config": "pairwise_ranknet",
+      "C": 0.05,
+      "val_mrr@5": 0.7083,
+      "val_acc": 0.7222,
+      "val_questions": 4
+    },
+    {
+      "config": "pairwise_ranknet",
+      "C": 0.25,
+      "val_mrr@5": 0.7083,
+      "val_acc": 0.7222,
+      "val_questions": 4
+    },
+    {
+      "config": "pairwise_ranknet",
+      "C": 1.0,
+      "val_mrr@5": 0.6667,
+      "val_acc": 0.7222,
+      "val_questions": 4
+    },
+    {
+      "config": "pairwise_ranknet",
+      "C": 4.0,
+      "val_mrr@5": 0.6667,
+      "val_acc": 0.7222,
+      "val_questions": 4
+    }
+  ],
+  "best_by_config": {
+    "pointwise_bce": {
+      "best_C": 0.05,
+      "val_mrr@5": 0.7083,
+      "val_acc": 0.7778
+    },
+    "pairwise_ranknet": {
+      "best_C": 0.05,
+      "val_mrr@5": 0.7083,
+      "val_acc": 0.7222
+    }
+  },
+  "selected_config": "pointwise_bce",
+  "model_weights": {
+    "pointwise_bce": {
+      "dense_cosine": 0.3231,
+      "unigram_recall": 0.3052,
+      "unigram_precision": 0.1686,
+      "unigram_jaccard": 0.2092,
+      "bigram_overlap": 0.1365,
+      "idf_weighted_overlap": 0.3485,
+      "exact_3gram_hit": 0.0537,
+      "legal_section_match": 0.0,
+      "negation_alignment": 0.026,
+      "length_ratio_norm": 0.2426
+    },
+    "pairwise_ranknet": {
+      "dense_cosine": 0.5919,
+      "unigram_recall": 0.2591,
+      "unigram_precision": 0.085,
+      "unigram_jaccard": 0.1341,
+      "bigram_overlap": 0.0513,
+      "idf_weighted_overlap": 0.425,
+      "exact_3gram_hit": 0.0784,
+      "legal_section_match": 0.0,
+      "negation_alignment": 0.0757,
+      "length_ratio_norm": 0.3107
+    }
+  },
+  "public_evaluation": {
+    "hybrid_baseline": {
+      "avg_doc_recall@5": 1.0,
+      "avg_doc_mrr@5": 0.875,
+      "avg_passage_recall@5": 0.6,
+      "avg_passage_mrr@5": 0.475,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q02",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.25,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 4,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q03",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.5,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 2
+        },
+        {
+          "query_id": "Q04",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.25,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 4
+        },
+        {
+          "query_id": "Q05",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-71a194b827fe7b96",
+            "sc-cda23a965265eca6",
+            "sc-8dc1834aef48911f"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q06",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q07",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q08",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-4c4284c9c3e39208"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q09",
+          "pool_size": 20,
+          "top5_docs": [
+            "statute-contract-extract",
+            "statute-arbitration-extract"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q10",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-2438a5933b0f5db1",
+            "sc-cfcdca7344c4dff1",
+            "sc-d49d61fc4803b680"
+          ],
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        }
+      ]
+    },
+    "pointwise_bce": {
+      "avg_doc_recall@5": 1.0,
+      "avg_doc_mrr@5": 0.9,
+      "avg_passage_recall@5": 0.65,
+      "avg_passage_mrr@5": 0.575,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top1_rerank_score": 5.7827,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q02",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5",
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top1_rerank_score": 6.9346,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q03",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top1_rerank_score": 5.2712,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.5,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 2
+        },
+        {
+          "query_id": "Q04",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "top1_rerank_score": 5.4309,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q05",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6",
+            "sc-71a194b827fe7b96",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "top1_rerank_score": 6.5595,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q06",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "top1_rerank_score": 6.5369,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q07",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "top1_rerank_score": 6.3539,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q08",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-4c4284c9c3e39208"
+          ],
+          "top1_rerank_score": 5.3383,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q09",
+          "pool_size": 20,
+          "top5_docs": [
+            "statute-contract-extract",
+            "statute-arbitration-extract"
+          ],
+          "top1_rerank_score": 5.574,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q10",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680",
+            "sc-cfcdca7344c4dff1"
+          ],
+          "top1_rerank_score": 3.7925,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.5,
+          "passage_mrr@5": 0.25,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 4
+        }
+      ]
+    },
+    "pairwise_ranknet": {
+      "avg_doc_recall@5": 1.0,
+      "avg_doc_mrr@5": 0.8833,
+      "avg_passage_recall@5": 0.65,
+      "avg_passage_mrr@5": 0.57,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-796c056cd27c4167",
+            "sc-2438a5933b0f5db1",
+            "sc-26aa2adfaf277f30",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top1_rerank_score": 7.7648,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q02",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-26aa2adfaf277f30",
+            "sc-796c056cd27c4167",
+            "sc-7e4e483983b04ca5",
+            "sc-2438a5933b0f5db1"
+          ],
+          "top1_rerank_score": 8.3296,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.3333,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 3,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q03",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-26aa2adfaf277f30",
+            "sc-2438a5933b0f5db1",
+            "sc-7e4e483983b04ca5"
+          ],
+          "top1_rerank_score": 6.7419,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 0.5,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 0.5,
+          "first_doc_hit_rank": 2,
+          "first_passage_hit_rank": 2
+        },
+        {
+          "query_id": "Q04",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-efbf193a24e75f12",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "top1_rerank_score": 7.0489,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q05",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-4c4284c9c3e39208",
+            "sc-d49d61fc4803b680",
+            "sc-cda23a965265eca6",
+            "sc-71a194b827fe7b96",
+            "sc-f779aac6b4d00d4a"
+          ],
+          "top1_rerank_score": 8.0615,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q06",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-abaf0e20b5b849c1",
+            "sc-ab2a746e4d3deaf9",
+            "sc-d49d61fc4803b680"
+          ],
+          "top1_rerank_score": 7.8494,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q07",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-8fcec41b4f558d04",
+            "sc-03d72be4fab2889e"
+          ],
+          "top1_rerank_score": 7.9407,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.0,
+          "passage_mrr@5": 0.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 0
+        },
+        {
+          "query_id": "Q08",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-cda23a965265eca6",
+            "sc-f779aac6b4d00d4a",
+            "sc-4c4284c9c3e39208"
+          ],
+          "top1_rerank_score": 7.1095,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q09",
+          "pool_size": 20,
+          "top5_docs": [
+            "statute-contract-extract",
+            "statute-arbitration-extract"
+          ],
+          "top1_rerank_score": 7.3035,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 1.0,
+          "passage_mrr@5": 1.0,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 1
+        },
+        {
+          "query_id": "Q10",
+          "pool_size": 20,
+          "top5_docs": [
+            "sc-ab2a746e4d3deaf9",
+            "sc-efbf193a24e75f12",
+            "sc-2438a5933b0f5db1",
+            "sc-d49d61fc4803b680",
+            "sc-cfcdca7344c4dff1"
+          ],
+          "top1_rerank_score": 5.5771,
+          "doc_recall@5": 1.0,
+          "doc_mrr@5": 1.0,
+          "passage_recall@5": 0.5,
+          "passage_mrr@5": 0.2,
+          "first_doc_hit_rank": 1,
+          "first_passage_hit_rank": 5
+        }
+      ]
+    }
+  },
+  "sample_hybrid_top5": {
+    "Q01": [
+      {
+        "rank_hybrid": 1,
+        "passage_id": "sc-796c056cd27c4167::p0029",
+        "document_id": "sc-796c056cd27c4167",
+        "hybrid_score": 0.032522
+      },
+      {
+        "rank_hybrid": 2,
+        "passage_id": "sc-2438a5933b0f5db1::p0073",
+        "document_id": "sc-2438a5933b0f5db1",
+        "hybrid_score": 0.032018
+      },
+      {
+        "rank_hybrid": 3,
+        "passage_id": "sc-26aa2adfaf277f30::p0009",
+        "document_id": "sc-26aa2adfaf277f30",
+        "hybrid_score": 0.031258
+      },
+      {
+        "rank_hybrid": 4,
+        "passage_id": "sc-2438a5933b0f5db1::p0074",
+        "document_id": "sc-2438a5933b0f5db1",
+        "hybrid_score": 0.030622
+      },
+      {
+        "rank_hybrid": 5,
+        "passage_id": "sc-796c056cd27c4167::p0036",
+        "document_id": "sc-796c056cd27c4167",
+        "hybrid_score": 0.030579
+      }
+    ],
+    "Q04": [
+      {
+        "rank_hybrid": 1,
+        "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "hybrid_score": 0.031754
+      },
+      {
+        "rank_hybrid": 2,
+        "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "hybrid_score": 0.031545
+      },
+      {
+        "rank_hybrid": 3,
+        "passage_id": "sc-efbf193a24e75f12::p0008",
+        "document_id": "sc-efbf193a24e75f12",
+        "hybrid_score": 0.030798
+      },
+      {
+        "rank_hybrid": 4,
+        "passage_id": "sc-efbf193a24e75f12::p0018",
+        "document_id": "sc-efbf193a24e75f12",
+        "hybrid_score": 0.030679
+      },
+      {
+        "rank_hybrid": 5,
+        "passage_id": "sc-efbf193a24e75f12::p0007",
+        "document_id": "sc-efbf193a24e75f12",
+        "hybrid_score": 0.029877
+      }
+    ],
+    "Q09": [
+      {
+        "rank_hybrid": 1,
+        "passage_id": "statute-contract-extract::p0015",
+        "document_id": "statute-contract-extract",
+        "hybrid_score": 0.032787
+      },
+      {
+        "rank_hybrid": 2,
+        "passage_id": "statute-contract-extract::p0016",
+        "document_id": "statute-contract-extract",
+        "hybrid_score": 0.032258
+      },
+      {
+        "rank_hybrid": 3,
+        "passage_id": "statute-contract-extract::p0019",
+        "document_id": "statute-contract-extract",
+        "hybrid_score": 0.031498
+      },
+      {
+        "rank_hybrid": 4,
+        "passage_id": "statute-contract-extract::p0002",
+        "document_id": "statute-contract-extract",
+        "hybrid_score": 0.031258
+      },
+      {
+        "rank_hybrid": 5,
+        "passage_id": "statute-contract-extract::p0017",
+        "document_id": "statute-contract-extract",
+        "hybrid_score": 0.03031
+      }
+    ],
+    "Q10": [
+      {
+        "rank_hybrid": 1,
+        "passage_id": "sc-ab2a746e4d3deaf9::p0058",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "hybrid_score": 0.032018
+      },
+      {
+        "rank_hybrid": 2,
+        "passage_id": "sc-ab2a746e4d3deaf9::p0054",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "hybrid_score": 0.031258
+      },
+      {
+        "rank_hybrid": 3,
+        "passage_id": "sc-efbf193a24e75f12::p0015",
+        "document_id": "sc-efbf193a24e75f12",
+        "hybrid_score": 0.031054
+      },
+      {
+        "rank_hybrid": 4,
+        "passage_id": "sc-ab2a746e4d3deaf9::p0057",
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "hybrid_score": 0.030777
+      },
+      {
+        "rank_hybrid": 5,
+        "passage_id": "sc-efbf193a24e75f12::p0013",
+        "document_id": "sc-efbf193a24e75f12",
+        "hybrid_score": 0.030622
+      }
+    ]
+  }
+}

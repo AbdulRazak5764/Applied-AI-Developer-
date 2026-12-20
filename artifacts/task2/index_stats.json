@@ -1,0 +1,12 @@
+{
+  "sparse_records_indexed": 244,
+  "sparse_words_indexed": 1000000,
+  "sparse_passages_indexed": 7193,
+  "dense_records_indexed": 244,
+  "dense_words_indexed": 1000000,
+  "dense_passages_indexed": 7193,
+  "dense_encoder": "TF-IDF + TruncatedSVD (256-d L2-normalized LSA embeddings)",
+  "dense_explained_variance": 0.2346,
+  "sparse_method": "BM25Okapi (k1=1.5, b=0.75)",
+  "hybrid_method": "Reciprocal Rank Fusion (RRF, k=60) over Sparse + Dense top-100"
+}

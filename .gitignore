@@ -1,0 +1,27 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets / credentials
+.env
+*.key
+*.pem
+
+# Large generated archives & OS junk
+*.zip
+.DS_Store
+Thumbs.db
+
+# Rebuildable large binary indexes & raw supplied dataset (see README)
+artifacts/task2/search_indexes.pkl
+data/
+DATA_PACK_README.md
+Applied_AI_Assignment.pdf
+file_manifest.json
+dataset_statistics.json
+DATA_FORMAT.md
